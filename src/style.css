@@ -1,0 +1,195 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: Linen;
+}
+
+.temple-header {
+  background-color: Maroon;
+  color: Gold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 4px solid Gold;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.main-nav button {
+  background: none;
+  border: 1px solid Gold;
+  color: White;
+  margin-left: 10px;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.main-nav button:hover {
+  background-color: Gold;
+  color: Maroon;
+}
+
+.hero-section {
+  background-color: DarkGoldenRod;
+  color: Maroon;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom: 10px double Maroon;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.heritage-card {
+  background: Ivory;
+  border: 2px solid Gold;
+  box-shadow: 8px 8px 0px Maroon;
+}
+
+.heritage-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.traditional-btn {
+  background-color: Maroon;
+  color: Gold;
+  border: 1px solid Gold;
+  padding: 10px 25px;
+  cursor: pointer;
+}
+
+.traditional-btn.liked {
+  background-color: Gold;
+  color: Maroon;
+}
+
+.view-container {
+  padding: 50px;
+  text-align: center;
+}
+
+.branch-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.branch-card {
+  background: Ivory;
+  border-left: 10px solid Maroon;
+  padding: 20px;
+  width: 280px;
+}
+
+.gold-btn {
+  background-color: DarkGreen;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.star {
+  font-size: 40px;
+  cursor: pointer;
+  color: LightGray;
+}
+
+.star.active {
+  color: OrangeRed;
+}
+
+.review-form {
+  max-width: 500px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.review-form input,
+.review-form textarea {
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 2px solid Maroon;
+}
+
+.review-form button {
+  background-color: DarkGoldenRod;
+  color: Maroon;
+  padding: 10px;
+  border: none;
+  font-weight: bold;
+}
+
+.review-list {
+  margin-top: 20px;
+  display: grid;
+  gap: 20px;
+}
+
+.review-card {
+  background: Ivory;
+  border-left: 8px solid Maroon;
+  padding: 15px;
+  text-align: left;
+}
+
+.review-stars {
+  color: OrangeRed;
+}
+
+.avg-rating {
+  font-weight: bold;
+  color: DarkGreen;
+}
+
+.heritage-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  margin: auto;
+}
+
+.heritage-form input,
+.heritage-form textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 2px solid Maroon;
+}
+
+.heritage-form button {
+  background-color: Maroon;
+  color: Gold;
+  padding: 12px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.heritage-footer {
+  background-color: Maroon;
+  color: Gold;
+  text-align: center;
+  padding: 20px;
+}
